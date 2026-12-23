@@ -41,27 +41,32 @@ Balanced Logistic Regression was selected as the preferred model, achieving 55.7
 ## Challenges and solutions
 
 **1. Number of invalid(-1) values in the dataset**
+
 Challenge: Several features contained -1 values, which represented unknown or missing information.
 
 Solution: replacing -1 with unknown(Nan) so they would not be misinterpreted as valid negative measurements.
 
 **2. Imbalance target variable class**
+
 Challenge: The dataset contain more non-claim cases than claim cases.
 
 Solution: To overcome this used class weight as "balanced" which automatically assigns higher penalty weights to misclassifying the minority class ensuring the model learns patterns from both classes effectively.
 
 **3. Low recall in some models**
+
 Challenge: Standard models mostly predicted the majority class and failed to identify many actual claim cases.
 
 Solution: Evaluated balanced models to improve the identification of positive claim cases.
 
 **4. Low Precision in balanced models**
+
 Challenegs: While balancing class weights improved recall, it also increased false positives—causing the model to flag some non-claim customers as high risk and lowering precision
 
 Solution: Solution: Compared precision, recall and F1 Score to understand between identifying claims and avoiding incorrect positive predictions.
 
 **5.limitation information for recommendations and insights:**
-Because this dataset focuses on insurance claims rather than actual customer purchases or marketing responses, the recommendations are based on general insurance insights.
+
+Challenge:Because this dataset focuses on insurance claims rather than actual customer purchases or marketing responses, the recommendations are based on general insurance insights.
 
 Solution: Prepared recommendations using available claim patterns and identified the need for actual purchase and campaign-response data for future purchase prediction.
 
